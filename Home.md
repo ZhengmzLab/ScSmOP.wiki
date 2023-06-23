@@ -49,7 +49,7 @@ It will create conda environment and install all the softwares ScSmOP required.
 
 ***Warings during installation do not affect ScSmOP usage, ignore them.***
 
-#### Activate conda env
+**Activate conda env**
 
 ```
     :~$ ./Tools/miniconda3/bin/conda init bash
@@ -59,7 +59,7 @@ It will create conda environment and install all the softwares ScSmOP required.
     (ScSmOP) :~$ 
 ```
 
-#### Suppose ScSmOP has been installed @
+**Suppose ScSmOP has been installed**
 
 ```
     ~/ScSmOP/
