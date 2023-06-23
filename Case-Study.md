@@ -1085,7 +1085,7 @@ The reference genome we selected is ***hg38***, and library name set to ***SHG02
 
 ---
 
-![Read structure](images/read-structure-1.png)
+![Read structure](https://github.com/tianzhongyuan/material/blob/main/ScSmOP_read-structure-1.png)
 
 ```
     (ScSmOP) :~/SHG023$ ls
@@ -1145,7 +1145,7 @@ A generate DIY procedure of ScSmOP contains 4 steps:
 3. Generate custom configuration file.
 4. Decide experiment type and replace default configuration file with custom configuration file when run `scsmop.sh`.
 
-![DIY-procedure](images/overall-procedure.png)
+![DIY-procedure](https://github.com/tianzhongyuan/material/blob/main/ScSmOP_overall-procedure.png)
 
 **Edit configuration file**
 
@@ -1157,7 +1157,7 @@ A generate DIY procedure of ScSmOP contains 4 steps:
 
 Example procedure of SHG023.
 
-![Exp-procedure](images/specific-procedure.png)
+![Exp-procedure](https://github.com/tianzhongyuan/material/blob/main/ScSmOP_specific-procedure.png)
 
 **Modifying *OriginalConfigFile.json***
 
