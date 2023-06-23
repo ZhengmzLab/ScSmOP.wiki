@@ -81,7 +81,7 @@ Reference [BWA manual](https://bio-bwa.sourceforge.net/bwa.shtml)
 ```
 
 
-#### Suppose BWA index has been generated @
+**Suppose BWA index has been generated**
 
 ```
     ~/RefGenome/bwa_hg38_index/
@@ -114,7 +114,7 @@ Then build STAR reference genome:
 
 *Note: to build hg38 STAR reference genome require at least 32 GB memory.*
 
-#### Suppose STAR index has been generated @
+**Suppose STAR index has been generated**
 
 ```
     ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
