@@ -29,7 +29,7 @@ First, download ScSmOP to your computer:
 
 ### 2.1 Conda installed user
 
-If you are familiar with linux operate system and conda, after activate conda, you can install ScSmOP using the one-click `local_install_ScSmOP_dependencies_require_conda_exist.sh`
+If you are familiar with linux operate system and Conda, after activate conda, you can install ScSmOP using the one-click `local_install_ScSmOP_dependencies_require_conda_exist.sh`
 
 ```
     (base) :~$ bash local_install_ScSmOP_dependencies_require_conda_exist.sh
@@ -37,19 +37,19 @@ If you are familiar with linux operate system and conda, after activate conda, y
 
 It will automatically create a conda environment `ScSmOP` and install all the softwares ScSmOP required.
 
-### 2.2 Do not have conda in computer
+### 2.2 Do not have Conda in computer
 
-For users who are not familiar with linux operate system or conda, we prepared one-click `local_install_ScSmOP_dependencies_install_conda_for_you.sh` to install ScSmOP:
+For users who are not familiar with linux operate system or Conda, we prepared one-click `local_install_ScSmOP_dependencies_install_conda_for_you.sh` to install ScSmOP:
 
 ```
     :~$ bash local_install_ScSmOP_dependencies_install_conda_for_you.sh
 ```
 
-It will create conda environment and install all the softwares ScSmOP required.
+It will create Conda environment and install all the softwares ScSmOP required.
 
 ***Warings during installation do not affect ScSmOP usage, ignore them.***
 
-**Activate conda env**
+**Activate Conda env**
 
 ```
     :~$ ./Tools/miniconda3/bin/conda init bash
