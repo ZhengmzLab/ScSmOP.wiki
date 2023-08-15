@@ -14,5 +14,5 @@ Module configuration implemented by ScSmOP for different techniques. The row nam
 |scATAC-seq| | |*|*| | | | |
 |scARS-seq|RNA| |*| |*| | |*|
 |scARS-seq|ATAC| | |*| |*| | |
-|Spatial | | |*| |*| | |*|
-|Transcriptomics| | | | | | | | |
+|Spatial Transcriptomics| | |*| |*| | |*|
+|| | | | | | | | |
