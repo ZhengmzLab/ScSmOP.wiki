@@ -828,19 +828,21 @@ The reference genome we selected is ***hg38***, and library name set to ***PBMC*
 There were 2 types of reads: ***Read 1***, containing ***16 bp spatial barcode*** (chromium barcode) from its first base pair, followed by a ***12 bp UMI***; ***Read 2***, containing ***91 bp transcript*** which need to be aligned to reference genome.
 
 ```
-    (ScSmOP) :~/Spatial/Visium_Mouse_Olfactory_Bulb_fastqs$ ls
-    5k_pbmc_v3_S1_L001_I1_001.fastq.gz  5k_pbmc_v3_S1_L003_I1_001.fastq.gz
-    5k_pbmc_v3_S1_L001_R1_001.fastq.gz  5k_pbmc_v3_S1_L003_R1_001.fastq.gz
-    5k_pbmc_v3_S1_L001_R2_001.fastq.gz  5k_pbmc_v3_S1_L003_R2_001.fastq.gz
-    5k_pbmc_v3_S1_L002_I1_001.fastq.gz  5k_pbmc_v3_S1_L004_I1_001.fastq.gz
-    5k_pbmc_v3_S1_L002_R1_001.fastq.gz  5k_pbmc_v3_S1_L004_R1_001.fastq.gz
-    5k_pbmc_v3_S1_L002_R2_001.fastq.gz  5k_pbmc_v3_S1_L004_R2_001.fastq.gz
+   (ScSmOP) :~/Spatial/Visium_Mouse_Olfactory_Bulb_fastqs$ ls
+Visium_Mouse_Olfactory_Bulb_S1_L001_I1_001.fastq.gz  Visium_Mouse_Olfactory_Bulb_S1_L003_I1_001.fastq.gz
+Visium_Mouse_Olfactory_Bulb_S1_L001_I2_001.fastq.gz  Visium_Mouse_Olfactory_Bulb_S1_L003_I2_001.fastq.gz
+Visium_Mouse_Olfactory_Bulb_S1_L001_R1_001.fastq.gz  Visium_Mouse_Olfactory_Bulb_S1_L003_R1_001.fastq.gz
+Visium_Mouse_Olfactory_Bulb_S1_L001_R2_001.fastq.gz  Visium_Mouse_Olfactory_Bulb_S1_L003_R2_001.fastq.gz
+Visium_Mouse_Olfactory_Bulb_S1_L002_I1_001.fastq.gz  Visium_Mouse_Olfactory_Bulb_S1_L004_I1_001.fastq.gz
+Visium_Mouse_Olfactory_Bulb_S1_L002_I2_001.fastq.gz  Visium_Mouse_Olfactory_Bulb_S1_L004_I2_001.fastq.gz
+Visium_Mouse_Olfactory_Bulb_S1_L002_R1_001.fastq.gz  Visium_Mouse_Olfactory_Bulb_S1_L004_R1_001.fastq.gz
+Visium_Mouse_Olfactory_Bulb_S1_L002_R2_001.fastq.gz  Visium_Mouse_Olfactory_Bulb_S1_L004_R2_001.fastq.gz
 ```
 
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/Spatial/Visium_Mouse_Olfactory_Bulb_fastqs$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n Spatial -1 5k_pbmc_v3_S1_L001_R1_001.fastq.gz,5k_pbmc_v3_S1_L002_R1_001.fastq.gz,5k_pbmc_v3_S1_L003_R1_001.fastq.gz,5k_pbmc_v3_S1_L004_R1_001.fastq.gz -2 R2.fq -2 5k_pbmc_v3_S1_L001_R2_001.fastq.gz,5k_pbmc_v3_S1_L002_R2_001.fastq.gz,5k_pbmc_v3_S1_L003_R2_001.fastq.gz,5k_pbmc_v3_S1_L004_R2_001.fastq.gz -r ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10
+    (ScSmOP) :~/Spatial/Visium_Mouse_Olfactory_Bulb_fastqs$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n Spatial -1  (ScSmOP) :~/Spatial/Visium_Mouse_Olfactory_Bulb_fastqs$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n Spatial -1 Visium_Mouse_Olfactory_Bulb_S1_L001_R1_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L002_R1_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L003_R1_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L004_R1_001.fastq.gz -2 Visium_Mouse_Olfactory_Bulb_S1_L001_R2_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L002_R2_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L003_R2_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L004_R2_001.fastq.gz -r ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10 –c ~/ScSmOP/ConfigFiles/10x_spatial-rna_config.json
 ```
 
 **Check finish**
