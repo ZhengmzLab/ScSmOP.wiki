@@ -504,7 +504,7 @@ There were 2 types of reads: ***Read 1***, containing ***150 bp genomic fragment
 
 ```
 
-    (ScSmOP) :~/scSPRITE$ ~/ScSmOP/scsmop.sh -t rdsprite -n scSPRITE -1 SRR12212044_1.fastq.gz -2 SRR12212044_2.fastq.gz -r ~/RefGenome/mm9_star_index_v2.7.9 -@ 10
+    (ScSmOP) :~/scSPRITE$ ~/ScSmOP/scsmop.sh -t scsprite -n scSPRITE -1 SRR12212044_1.fastq.gz -2 SRR12212044_2.fastq.gz -r ~/RefGenome/mm9_star_index_v2.7.9 -@ 10
 ```
 
 **Check finish**
