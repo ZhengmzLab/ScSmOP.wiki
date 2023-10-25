@@ -470,7 +470,7 @@ The reference genome we selected is ***mm9***, and library name set to ***scSPRI
 **Suppose STAR index has been generated @**
 
 ```
-    ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
+    ~/RefGenome/mm9_star_index_v2.7.9/
 ```
 
 **Make directory for the project**
@@ -842,7 +842,7 @@ Visium_Mouse_Olfactory_Bulb_S1_L002_R2_001.fastq.gz  Visium_Mouse_Olfactory_Bulb
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/Spatial/Visium_Mouse_Olfactory_Bulb_fastqs$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n Spatial -1  (ScSmOP) :~/Spatial/Visium_Mouse_Olfactory_Bulb_fastqs$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n Spatial -1 Visium_Mouse_Olfactory_Bulb_S1_L001_R1_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L002_R1_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L003_R1_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L004_R1_001.fastq.gz -2 Visium_Mouse_Olfactory_Bulb_S1_L001_R2_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L002_R2_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L003_R2_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L004_R2_001.fastq.gz -r ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10 –c ~/ScSmOP/ConfigFiles/10x_spatial-rna_config.json
+    (ScSmOP) :~/Spatial/Visium_Mouse_Olfactory_Bulb_fastqs$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n Spatial -1 Visium_Mouse_Olfactory_Bulb_S1_L001_R1_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L002_R1_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L003_R1_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L004_R1_001.fastq.gz -2 Visium_Mouse_Olfactory_Bulb_S1_L001_R2_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L002_R2_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L003_R2_001.fastq.gz,Visium_Mouse_Olfactory_Bulb_S1_L004_R2_001.fastq.gz -r ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10 –c ~/ScSmOP/ConfigFiles/10x_spatial-rna_config.json
 ```
 
 **Check finish**
