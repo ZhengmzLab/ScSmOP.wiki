@@ -4,7 +4,7 @@ There are four directories storing the processed files by ScSmOP:
 
 - 01.BarcodeIden
   - Results of barcode identification
-    - [Result FASTQs](#resulting-fastqs) with idenfified barcodes and identifier information 
+    - [Result FASTQs](#resulting-fastqs) with identified barcodes and identifier information 
     - [Barcoding statistics](#barcoding-statistics)
     - [Genomic material statistics](#genomic-material-statistics)
     - [Library idb files](#idb-files)
