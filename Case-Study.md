@@ -7,7 +7,7 @@ We prepared testing datasets from different types of single-cell single-molecule
 |3. SPRITE|Single-molecule 3D Genomics|SPRITE|SPRITE|GSM3154194|
 |4. RNA-DNA SPRITE|Sinle-molecule 3D Genomics|RNA-DNA SPRITE|rdSPRITE|GSM4579992|
 |5. scSPRITE|Single-cell single-molecule 3D Genomics|scSPRITE|mESC scSPRITE|GSM4669508|
-|6. 10× Genomics (V1) Single Cell ATAC|scATAC-seq|10× Genomics (v2) Single Cell ATAC|Human PBMC|[10X Genomics](https://www.10xgenomics.com/resources/datasets/500-peripheral-blood-mononuclear-cells-pbm-cs-from-a-healthy-donor-next-gem-v-1-1-1-1-standard-2-0-0)|
+|6. 10× Genomics (V1) Single Cell ATAC|scATAC-seq|10× Genomics (v1) Single Cell ATAC|Human PBMC|[10X Genomics](https://www.10xgenomics.com/resources/datasets/500-peripheral-blood-mononuclear-cells-pbm-cs-from-a-healthy-donor-next-gem-v-1-1-1-1-standard-2-0-0)|
 |7. Chromium Single Cell Multiome ATAC + Gene Expression|Single-cell multisome|Chromium Single Cell Multiome ATAC + Gene Expression|Human PBMC|[10X Genomics](https://www.10xgenomics.com/resources/datasets/pbmc-from-a-healthy-donor-no-cell-sorting-3-k-1-standard-2-0-0)|
 |8. Visum Spatial Gene Expression|Spatial Transcriptomics|Visum Spatial Gene Expression|mouse olfactory bulb|[10X Genomics](https://www.10xgenomics.com/resources/datasets/adult-mouse-olfactory-bulb-1-standard-1)|
 |9. 10× Genomics (V3) Single Cell Gene Expression (parallel with UniverSC)|scRNA-seq|10× Genomics (v3) Single Cell Gene Expression|Tiny FASTQ of human chr21|[Drop-seq GitHub](https://github.com/minoda-lab/universc/tree/master/test/shared/cellranger-tiny-fastq/3.0.0)|
