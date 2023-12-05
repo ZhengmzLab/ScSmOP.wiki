@@ -81,7 +81,7 @@ Some of these tools are used in processing all kinds of data while some of these
 
 \* *Modified STAR source code to make it capable of processing BARP produced FASTQ files while retaining exact other functions.*
 
-## 3. What if some tools failed to install
+## 3. Trouble Shooting of Installation
 
 There are two kinds of reminders if some tools failed to install:
 
