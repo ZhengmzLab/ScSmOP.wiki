@@ -2,7 +2,7 @@
 
 A successful installation check list:
 
-**1. Unzipped configuration files under `ConfigFiles`**
+#### 1.1 Unzipped configuration files under `ConfigFiles`
 ```
     $ ls ConfigFiles
         10x_scarc-atac_config.json  10x_spatial-rna_config.json                OriginalConfigFile_rdSPRITE.json          chia-drop_config.json
@@ -12,7 +12,7 @@ A successful installation check list:
         10x_scrna_v3_config.json    OriginalConfigFile_Spatial-scRNA-seq.json  bgi_scrna-seq_config.json                 sprite_config.json
 ```
 
-**2. Unzipped barcode whitelist files under `BarcodeBucket`**
+#### 1.2 Unzipped barcode whitelist files under `BarcodeBucket`
 ```
     $ ls BarcodeBucket
         3M-february-2018.txt            SPRITE.EVEN.txt      rdSPRITE.ODD.txt             scSPRITE_Y_Barcode.txt     visium-v4.txt
@@ -23,7 +23,7 @@ A successful installation check list:
         737K-cratac-v1.txt              rdSPRITE.EVEN.txt    scSPRITE_EVEN_Barcode.txt    visium-v3.txt
         SPRITE.DPM.txt                  rdSPRITE.LIGTAG.txt  scSPRITE_ODD_Barcode.txt     visium-v3_coordinates.txt
 ```
-**3. Executable pipeline (*-rwxrwxrwx*) scripts files under `PipelineScript`**
+#### 1.3 Executable pipeline (*-rwxrwxrwx*) scripts files under `PipelineScript`
 ```
     $ ls -l PipelineScript/
         -rwxrwxrwx 1 kasenjing kasenjing  1117 Sep 25 23:37 10x_scrna-v2.sh
@@ -42,7 +42,7 @@ A successful installation check list:
         -rwxrwxrwx 1 kasenjing kasenjing  1293 Sep 25 20:19 scSPRITE.sh
         -rwxrwxrwx 1 kasenjing kasenjing  2858 Sep 25 23:37 scarc.sh
 ```
-**4. Executable bioinformatic tools under `Tools`**
+#### 1.4 Executable bioinformatic tools under `Tools`
 ```
     $ ls Tools
         BARP    
@@ -85,7 +85,7 @@ Some of these tools are used in processing all kinds of data while some of these
 
 There are two kinds of reminders if some tools failed to install:
 
-#### 1. Tools installed with conda: *samtools macs2 bedtools Rscript bwa pairtools*
+#### 3.1 Tools installed with conda: *samtools macs2 bedtools Rscript bwa pairtools*
 ```
     Installation of [Tool] failed, you may need to reinstall them with
 
@@ -98,7 +98,7 @@ Reinstall Tools, for example: macs2:
     conda install macs2=2.2.9.1 -n ScSmOP -y
 ```
 
-#### 2. Tools compiled locally: *BARP STAR*
+#### 3.2 Tools compiled locally: *BARP STAR*
 ```
     Installation of  failed, it may caused by the failed installation of "gcc", "g++", reinstall these with
             conda install -c conda-forge/label/cf202003 cxx-compiler -y -n ScSmOP
