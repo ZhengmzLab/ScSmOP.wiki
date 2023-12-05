@@ -64,7 +64,7 @@ A successful installation check list:
 ```
 Some of these tools are used in processing all kinds of data while some of these don't ([Detail](#2-tools)).
 
-## 2. Tools 
+## 2. Software & Version 
 |Tool|Version|Used in|URL|
 |---|:---:|:---:|:---:|
 |BARP|0.0.1|All|This Repository|
