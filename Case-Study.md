@@ -875,7 +875,7 @@ Visium_Mouse_Olfactory_Bulb_S1_L002_R2_001.fastq.gz  Visium_Mouse_Olfactory_Bulb
 
 ---
 
-# 9. 10× Genomics (V3) Single Cell Gene Expression
+# 9. 10× Genomics (V3) Single Cell Gene Expression (parallel with UniverSC)
 
 **Project description**
 
